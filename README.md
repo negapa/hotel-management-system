@@ -1,7 +1,7 @@
 # Hotel Management System
 
 A desktop application written in Java with Swing for running a small hotel. It keeps the guests, rooms, bookings and orders
-in a local SQLite database (through JDBC) and handles check-in, check-out and the bill. 
+in a local SQLite database (through JDBC) and handles check-in, check-out and the bill.
 
 ## Description
 The main window (`ControlPanel`) is split into these parts:
@@ -29,6 +29,16 @@ Requires a JDK, version 8 or newer.
 
 **With NetBeans:** open this folder as a project (it is a NetBeans project) and run it. The main class is `I3.UI.ControlPanel`.
 
+## Libraries
+The jar files in `lib` are added to the project's classpath:
+
+| Library | Used for |
+|---|---|
+| `sqlite-jdbc` | The JDBC driver for the SQLite database |
+| `rs2xml` | Filling the tables of the windows from the results of a query |
+| `jcalendar` | The date chooser |
+| `joda-time` | Dates and the number of days between two dates |
+| `swingx` | Auto-complete in the combo boxes |
 
 ## Notes
 This was a group project for AP course.
