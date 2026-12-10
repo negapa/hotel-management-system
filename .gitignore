@@ -1,0 +1,12 @@
+# build output
+build/
+dist/
+out/
+*.class
+
+# IDE files with local paths
+.idea/
+*.iml
+nbproject/private/
+
+Thumbs.db
